@@ -11,12 +11,12 @@ bc.. using PostmarkDotNet;
 
 PostmarkMessage message = new PostmarkMessage
 {
-    From = “sender@example.com”,
-    To = “receiver@example.com”,
-    Subject = “Test”,
-    HtmlBody = “Hello”,
-    TextBody = “Hello”,
-    ReplyTo = “reply@example.com”,
+    From = "sender@example.com",
+    To = "receiver@example.com",
+    Subject = "Test",
+    HtmlBody = "Hello",
+    TextBody = "Hello",
+    ReplyTo = "reply@example.com",
     Headers = new NameValueCollection {{"CUSTOM-HEADER", "value"}}
 };
 
