@@ -1,0 +1,9 @@
+### Pre-requisites
+- You’ll need to go to http://postmarkapp.com and sign up for a new account.
+- You’ll need a server token, obtained when you set up a new server on your existing account.
+- You’ll need to verify at least one sender signature, which is the email address used for the “From” value (http://postmarkapp.com/signatures)
+
+### Using the Postmark API with the Postmark.NET Client
+* [Sending text or html messages](http://#)
+* [Using the Bounce API](http://#)
+* [Gathering your sending statistics](http://#)
