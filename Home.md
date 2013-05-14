@@ -7,4 +7,4 @@
 * [Sending text and html email messages](https://github.com/jptoto/postmark-dotnet/wiki/Sending-text-and-html-email-messages)
 * [Sending Attachments](https://github.com/jptoto/postmark-dotnet/wiki/Sending-Attachments)
 * [Using the Bounce API](https://github.com/jptoto/postmark-dotnet/wiki/Using-the-Bounce-API)
-* [Gathering your sending statistics](http://#)
+* [Gathering your sending statistics](https://github.com/jptoto/postmark-dotnet/wiki/Sending-Statistics)
