@@ -27,5 +27,3 @@ If there was a problem sending your message to the API, the error message will b
 To send an html-based email, simply add the HtmlBody field to the PostmarkMessage object.
 
 `message.HtmlBody = "<h1>Hello!</h1>";`
-
-## Using the .NET message object in Postmark.NET
