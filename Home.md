@@ -4,6 +4,6 @@
 - You’ll need to verify at least one sender signature, which is the email address used for the “From” value (http://postmarkapp.com/signatures)
 
 ### Using the Postmark API with the Postmark.NET Client
-* [Sending text and html email messages](http://#)
+* [Sending text and html email messages](https://github.com/jptoto/postmark-dotnet/wiki/Sending-text-and-html-email-messages)
 * [Using the Bounce API](http://#)
 * [Gathering your sending statistics](http://#)
