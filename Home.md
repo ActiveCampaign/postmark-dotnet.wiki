@@ -5,5 +5,6 @@
 
 ### Using the Postmark API with the Postmark.NET Client
 * [Sending text and html email messages](https://github.com/jptoto/postmark-dotnet/wiki/Sending-text-and-html-email-messages)
+* [Sending Attachments](http://#)
 * [Using the Bounce API](http://#)
 * [Gathering your sending statistics](http://#)
