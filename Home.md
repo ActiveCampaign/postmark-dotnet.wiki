@@ -6,6 +6,7 @@
 ### Using the Postmark API with the Postmark.NET Client
 * [Sending text and html email messages](https://github.com/jptoto/postmark-dotnet/wiki/Sending-text-and-html-email-messages)
 * [Sending Attachments](https://github.com/jptoto/postmark-dotnet/wiki/Sending-Attachments)
+* [Sending Batches](https://github.com/jptoto/postmark-dotnet/wiki/Sending-Batches)
 * [Using the Bounce API](https://github.com/jptoto/postmark-dotnet/wiki/Using-the-Bounce-API)
 * [Adding Custom Headers](https://github.com/jptoto/postmark-dotnet/wiki/Custom-Headers)
 * [Gathering your sending statistics](https://github.com/jptoto/postmark-dotnet/wiki/Sending-Statistics)
