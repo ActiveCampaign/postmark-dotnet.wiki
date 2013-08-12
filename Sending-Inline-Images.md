@@ -2,9 +2,9 @@ Sending inline images is simple with the Postmark library and is fully supported
 
     PostmarkMessage message = new PostmarkMessage
     {
-        From = "jp@wildbit.com",
-        To = "james.p.toto@gmail.com",
-        Subject = "postmark-dotnet testing ssl api 4",
+        From = "someone@example.com",
+        To = "recipient@someone.com",
+        Subject = "Inline Images",
         TextBody = "Hello",
         HtmlBody = "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=ISO-8859-1\"></head><body text=\"#000000\" bgcolor=\"#FFFFFF\">test<br><img alt=\"bacon\" src=\"cid:bacon001.jpg\" width=\"600\" height=\"442\"><br></body></html>",
         Headers = new NameValueCollection { { "CUSTOM-HEADER", "value" } },
