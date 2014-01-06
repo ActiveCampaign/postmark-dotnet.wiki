@@ -1,18 +1,18 @@
 You may use the Postmark batch API to send as many as 500 messages at a time as such:
 
     var message1 = new PostmarkMessage();`
-    message.To = "someone@someplace.com";
-    message.Cc = "someoneelse@someplace.com";
-    message.Subject = "Message 1";
-    message.Textbody = "Some plain text";
-    message.From = "you@yourdomain.com";
+    message1.To = "someone@someplace.com";
+    message1.Cc = "someoneelse@someplace.com";
+    message1.Subject = "Message 1";
+    message1.TextBody = "Some plain text";
+    message1.From = "you@yourdomain.com";
 
     var message2 = new PostmarkMessage();`
-    message.To = "someone@someplace.com";
-    message.Cc = "someoneelse@someplace.com";
-    message.Subject = "Message 2";
-    message.Textbody = "Some plain text";
-    message.From = "you@yourdomain.com";
+    message2.To = "someone@someplace.com";
+    message2.Cc = "someoneelse@someplace.com";
+    message2.Subject = "Message 2";
+    message2.TextBody = "Some plain text";
+    message2.From = "you@yourdomain.com";
 
     PostmarkMessage[] messageList = new PostmarkMessage[] {message1, message2};
 
