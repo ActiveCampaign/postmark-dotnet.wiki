@@ -29,6 +29,6 @@ To send an html-based email, simply add the HtmlBody field to the PostmarkMessag
 `message.HtmlBody = "<h1>Hello!</h1>";`
 
 ## Tracking Opens
-By setting TrackOpens to `true` we can use Postmark's (open tracking)[http://developer.postmarkapp.com/developer-build.html#open-tracking] feature.
+By setting TrackOpens to `true` we can use Postmark's [open tracking](http://developer.postmarkapp.com/developer-build.html#open-tracking) feature.
 
 `message.TrackOpens = true;`
