@@ -10,7 +10,7 @@ We can now add recipients to the To, CC, and BCC fields as needed.
     message.To = "someone@someplace.com";
     message.Cc = "someoneelse@someplace.com";
     message.Subject = "A fun test email!";
-    message.Textbody = "Some plain text";
+    message.TextBody = "Some plain text";
     message.From = "you@yourdomain.com";
 
 We'll need a PostmarkClient object in order to send our message.
