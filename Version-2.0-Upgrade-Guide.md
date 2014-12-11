@@ -8,9 +8,17 @@ Version 2.0 of Postmark.Net has been designed from the ground up to take advanta
 
 ---
 
-##### `PostmarkBounce` now has an Integer ID:
+##### Super-fast TLDR; Upgrade Path:
+Add these two lines to your code:
 
-The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
+```csharp
+using PostmarkDotNet;
+using PostmarkDotNet.Legacy;
+```
+
+In most cases, adding the following two lines to the top of files that use the PostmarkClient should allow you to continue using the client as you did before, without additional modifications:
+
+Of course, we did a lot of work to modernize and improve the library that we think you'll benefit from, read on for more information...
 
 ##### "Legacy" Extension Methods Ease the Upgrade:
 
@@ -21,6 +29,10 @@ using PostmarkDotNet.Legacy;
 ```
 
 *These extension methods are supplied to ease the transition to 2.0, but we recommend using the Task-based methods (those methods ending with "Async"), as the syntax and interactions are much simpler, and there is less overhead if you call them directly (instead of proxying them through the legacy extension methods).*
+##### `PostmarkBounce` now has an Integer ID:
+
+The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
+
 
 ##### The `PostmarkClient` is now Task-based:
 
@@ -43,7 +55,7 @@ While we recommend leveraging the asynchronous capabilities of the new client, i
 //TODO: async to sync example
 ```
 
-##### `PostmarkClient` Eliminates Redundant Members:
+##### The `PostmarkClient` Eliminates Redundant Members:
 
 The `PostmarkClient` class no longer implements `Authority` or `ServerToken` properties. Both of these properties can be specified on the `PostmarkClient` constructor. Instead of "reusing" clients with new tokens/authorities, instantiate new client objects with the values you want to use.
 
@@ -63,7 +75,7 @@ using PostmarkDotNet;
 
 This will ensure that all functionality is exposed to through the Visual Studio's Code Completion.
 
-##### Method of Sending `MailMessage`s Is Improved:
+##### Method of Sending `MailMessage` is Improved:
 
 In the 1.x client, it was necessary to construct a `PostmarkMessage` from a `MailMessage` before sending with the client. In 2.0, you can send a `MailMessage` directly, without first creating a `PostmarkMessage`:
 
