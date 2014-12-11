@@ -12,9 +12,19 @@ Version 2.0 of Postmark.Net has been designed from the ground up to take advanta
 
 The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
 
-##### `PostmarkClient` is Task-based:
+##### "Legacy" Extension Methods Ease the Upgrade:
 
-The `PostmarkClient` is "Task-first", meaning that they return `Task`s instead of response objects directly. You can use them with the async/await keywords, which are generally cleaner, compared to the older `IAsyncResult` paradigm:
+If you have already made extensive use of the `PostmarkClient` from version 1.x, you can include the "PostmarkDotNet.Legacy" namespace in your code to ease the transition to 2.0. By including this namespace, we simulate most of the 1.x API so that you can minimize code changes when upgrading:
+
+``` csharp
+using PostmarkDotNet.Legacy;
+```
+
+*These extension methods are supplied to ease the transition to 2.0, but we recommend using the Task-based methods (those methods ending with "Async"), as the syntax and interactions are much simpler, and there is less overhead if you call them directly (instead of proxying them through the legacy extension methods).*
+
+##### The `PostmarkClient` is now Task-based:
+
+The `PostmarkClient` is "Async-first", meaning that they return `Task`s instead of response objects directly. You can use them with the async/await keywords, which are generally cleaner, compared to the older `IAsyncResult` paradigm:
 
 ###### Async Example (v1.x):
 ``` csharp
@@ -42,6 +52,16 @@ Due to the fact that .net 4.5 allows "optional" parameters, the client class als
 ```csharp
 //TODO: example
 ```
+
+##### Some Functionality is Supplied as Extension Methods:
+
+In order to keep the core client class simple and easy to test, some functionality is supplied using "extension methods." Therefore, whenever you use PostmarkClient, you should include this using statement at the top of your file:
+
+```csharp
+using PostmarkDotNet;
+```
+
+This will ensure that all functionality is exposed to through the Visual Studio's Code Completion.
 
 ##### Method of Sending `MailMessage`s Is Improved:
 
