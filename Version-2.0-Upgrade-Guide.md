@@ -8,7 +8,7 @@ Version 2.0 of Postmark.Net has been designed from the ground up to take advanta
 
 ---
 
-##### Super-fast TLDR; Upgrade Path:
+##### Super-fast, TL;DR, Upgrade Path:
 Add these two lines to your code:
 
 ```csharp
@@ -16,9 +16,9 @@ using PostmarkDotNet;
 using PostmarkDotNet.Legacy;
 ```
 
-In most cases, adding the following two lines to the top of files that use the PostmarkClient should allow you to continue using the client as you did before, without additional modifications:
+**In most cases,** adding the above two lines to the top of files that use the `PostmarkClient` should allow you to continue using the client as you did before, without additional modifications:
 
-Of course, we did a lot of work to modernize and improve the library that we think you'll benefit from, read on for more information...
+Of course, we did a lot of work to modernize and improve the library that we think you'll benefit from, so read on for more information...
 
 ##### "Legacy" Extension Methods Ease the Upgrade:
 
