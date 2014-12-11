@@ -10,4 +10,5 @@ If you're new to Postmark, _welcome_! You can get started with the latest versio
 
 The Postmark.Net library has been substantially updated to leverage the latest plaform features available on .net 4.5. With these great improvements, you may need to update your use of the client when upgrading.
 
-_**If you're currently using version 1.x of the library, you should check out the [Version 2.0 Upgrade Guide](version-2.0-upgrade-guide).**_
+_**If you're currently using version 1.x of the library, 
+you should check out the [Version 2.0 Upgrade Guide](version-2.0-upgrade-guide).**_
