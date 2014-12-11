@@ -29,7 +29,8 @@ using PostmarkDotNet.Legacy;
 ```
 
 *These extension methods are supplied to ease the transition to 2.0, but we recommend using the Task-based methods (those methods ending with "Async"), as the syntax and interactions are much simpler, and there is less overhead if you call them directly (instead of proxying them through the legacy extension methods).*
-##### `PostmarkBounce` now has an Integer ID:
+
+##### The `PostmarkBounce` class now uses an Integer ID:
 
 The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
 
