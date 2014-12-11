@@ -1,4 +1,4 @@
-## About Postmark.Net:
+## About Postmark.Net
 
 **Postmark.Net** provides an easy to use .net library that will allow you to leverage the full power of the [Postmark API](https://postmarkapp.com/servers).
 
