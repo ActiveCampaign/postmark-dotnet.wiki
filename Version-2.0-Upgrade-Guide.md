@@ -1,4 +1,4 @@
-### Does 2.0 Affect Your App?
+### Does 2.0 Require Changes to Your App?
 _If_ your application targets older versions of .net (v2.0-v4.0), _no modifications should be needed._ The Postmark.Net NuGet package contains only minor revisions for the assemblies that target these older frameworks; You can continue to use the client as you have in the past.
 
 **If your application targets .net 4.5 or higher,** you may need to make a few modifications to your code to work with the 2.0 client. We've included some convenience extensions to make this transition easier, which will be discussed in more detail below.
