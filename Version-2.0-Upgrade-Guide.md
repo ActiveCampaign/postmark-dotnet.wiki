@@ -1,9 +1,60 @@
-Version 2.0 of Postmark.Net has been designed from the ground up to take advantage of the latest .net features. The following page outlines the major improvements to the library, with information about how and when you need to convert your existing code to leverage these new features.
+### Does 2.0 Affect Your App?
+_If_ your application targets older versions of .net (v2.0-v4.0), _no modifications should be needed._ The Postmark.Net NuGet package contains only minor revisions for the assemblies that target these older frameworks; You can continue to use the client as you have in the past.
 
-_If your application targets older versions of .net (2.0 through 4.0), the Postmark.Net NuGet package contains the same assemblies as the 1.6.1 release, and **no modifications to your application should be necessary if you are targeting these older frameworks.**_
+**If your application targets .net 4.5 or higher,** you may need to make a few modifications to your code to work with the 2.0 client. We've included some convenience extensions to make this transition easier, which will be discussed in more detail below.
 
-**If your application targets .net 4.5 or higher, you may need to make a few modifications to your code to work with the 2.0 client.**
+### About 2.0:
+Version 2.0 of Postmark.Net has been designed from the ground up to take advantage of the latest .net features. This page outlines the major improvements to the library, with information about how and when you need to convert your existing code to leverage these improvements.
 
 ---
 
-To be continued.
+##### `PostmarkBounce` now has an Integer ID:
+
+The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
+
+##### `PostmarkClient` is Task-based:
+
+The `PostmarkClient` is "Task-first", meaning that they return `Task`s instead of response objects directly. You can use them with the async/await keywords, which are generally cleaner, compared to the older `IAsyncResult` paradigm:
+
+###### Async Example (v1.x):
+``` csharp
+//TODO: async example
+``` 
+###### Async Example (v2.0):
+``` csharp
+
+//TODO: async example
+
+```
+
+While we recommend leveraging the asynchronous capabilities of the new client, if you want to use any of the client calls synchronously, we've included an extension method to do so:
+
+``` csharp
+//TODO: async to sync example
+```
+
+##### `PostmarkClient` Eliminates Redundant Members:
+
+The `PostmarkClient` class no longer implements `Authority` or `ServerToken` properties. Both of these properties can be specified on the `PostmarkClient` constructor. Instead of "reusing" clients with new tokens/authorities, instantiate new client objects with the values you want to use.
+
+Due to the fact that .net 4.5 allows "optional" parameters, the client class also eliminates a large number of method overloads that allowed for many permutations of methods with a different number of parameters. Now, you may call a client method using only the parameters you need, omitting any that are not applicable:
+
+```csharp
+//TODO: example
+```
+
+##### Method of Sending `MailMessage`s Is Improved:
+
+In the 1.x client, it was necessary to construct a `PostmarkMessage` from a `MailMessage` before sending with the client. In 2.0, you can send a `MailMessage` directly, without first creating a `PostmarkMessage`:
+
+###### Send a `MailMessage` (v1.0):
+``` csharp
+//TODO: example
+```
+
+###### Send a `MailMessage` (v2.0):
+``` csharp
+//TODO: example
+```
+
+
