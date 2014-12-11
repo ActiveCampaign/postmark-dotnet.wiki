@@ -16,7 +16,7 @@ using PostmarkDotNet;
 using PostmarkDotNet.Legacy;
 ```
 
-**In most cases,** adding the above two lines to the top of files that use the `PostmarkClient` should allow you to continue using the client as you did before, without additional modifications:
+_**In most cases,**_ adding the above two lines to the top of files that use the `PostmarkClient` should allow you to continue using the client as you did before, without additional modifications.
 
 Of course, we did a lot of work to modernize and improve the library that we think you'll benefit from, so read on for more information...
 
