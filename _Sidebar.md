@@ -15,13 +15,13 @@
 
 ### Version 2.0 Documentation
 * [Getting Started](Getting-Started)
-* [Version 2.0 Upgrade Guide](version-2.0-upgrade-guide)
+* [Version 2.0 Upgrade Guide](Version-2.0-Upgrade-Guide)
 * Sending Email
 * Analyzing Sent Messages
 	* Searching
-	* Getting a message dump
+	* Getting a Message Dump
 * Processing Inbound Email
-* Retriving Message Statistics
+* Retrieving Message Statistics
 * Handling Bounces
 * Managing Your Account
 	* Listing & Modifying Servers
