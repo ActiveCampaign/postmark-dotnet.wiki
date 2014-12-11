@@ -1,5 +1,6 @@
-You may use the Postmark batch API to send as many as 500 messages at a time as such:
+The Postmark batch API allows you to send up to 500 messages at a time:
 
+``` csharp
     var message1 = new PostmarkMessage();`
     message1.To = "someone@someplace.com";
     message1.Cc = "someoneelse@someplace.com";
@@ -19,10 +20,13 @@ You may use the Postmark batch API to send as many as 500 messages at a time as 
     var newClient = new PostmarkClient("server_token");
 
     var responses = newClient.SendMessages(messageList);
+``` 
 
-You may send as many as 500 batch messages at a time through the batch API. A PostmarkResponse is returned for each message in a list:
+A `PostmarkResponse` is returned for each message in a list:
 
+``` csharp
     foreach (var postmarkResponse in responses)
     {
-        Console.WriteLine("Response was: {0}", postmarkResponse.Message);    
+        Console.WriteLine("Response was: {0}", postmarkResponse.Message);
     }
+```

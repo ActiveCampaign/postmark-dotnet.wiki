@@ -1,19 +1,19 @@
-You can also use System.Net.Mail.MailMessage to compose message objects to send through Postmark.
+On plaforms that include the `System.Net.Mail` assembly, you may make use the system-provied `MailMessage` class to compose messages.
 
-    string to = "Some User <someone@example.com>";
-    string from = "Another User <someone_else@example.com>";
-    var mailMessage = new System.Net.MailMailMessage(from, to);
-    mailMessage.Subject = "Sending with Dotnet!";
-    mailMessage.Body = "Test Message";
+``` csharp
+string to = "Some User <someone@example.com>";
+string from = "Another User <someone_else@example.com>";
+var mailMessage = new System.Net.MailMailMessage(from, to);
+mailMessage.Subject = "Sending with Dotnet!";
+mailMessage.Body = "Test Message";
+```
 
-The PostmarkMessage class accepts a MailMessage object as a constructor parameter:
+The `PostmarkMessage` class accepts a `MailMessage` object as a constructor parameter:
 
-`var postmarkMessage = new PostmarkMessage(mailMessage);`
+``` csharp 
+	var postmarkMessage = new PostmarkMessage(mailMessage);
+```
 
-We'll need a PostmarkClient object in order to send our message.
+After you have acquired the `postmarkMessage` object, you may send it using the `PostmarkClient` as described on the [Sending-text-and-html-emails](Sending-text-and-html-emails) wiki article.
 
-`var newClient = new PostmarkClient("server_token");`
-
-Now we're ready to send our message.
-
-`var response = newClient.SendMessage(postmarkMessage);`
+*Note: In the 2.x library, you can send a `MailMessage` using the `PostmarkClient` without first converting it to a `PostmarkMessage`.*
