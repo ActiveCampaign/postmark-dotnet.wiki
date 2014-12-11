@@ -1,14 +1,13 @@
-### Pre-requisites:
-- You’ll need to [sign up](https://postmarkapp.com/sign_up) for a new account.
-- You’ll need a server token, obtained when you [set up a new server on your existing account](https://postmarkapp.com/servers).
-- You’ll need to verify at least one sender signature, which is the email address used for the `From` value of your messages, a signature can be obtained [here](https://postmarkapp.com/signatures).
+## About Postmark.Net:
 
-### Using the Postmark API:
-* [Sending text and html email messages](Sending-text-and-html-email-messages)
-* [Sending Attachments](Sending-Attachments)
-* [Sending Inline Images] (Sending-Inline-Images)
-* [Sending Batches](Sending-Batches)
-* [Using System.Net.Mail.MailMessage](Using-System.Net.Mail.MailMessage)
-* [Using the Bounce API](Using-the-Bounce-API)
-* [Adding Custom Headers](Custom-Headers)
-* [Gathering your sending statistics](Sending-Statistics)
+**Postmark.Net** provides an easy to use .net library that will allow you to leverage the full power of the [Postmark API](https://postmarkapp.com/servers).
+
+### Getting Started:
+
+If you're new to Postmark, _welcome_! You can get started with the latest version of the .net client on our [Getting-Started](Getting-Started) wiki page.
+
+### Upgrading from 1.x to 2.0:
+
+The Postmark.Net library has been substantially updated to leverage the latest plaform features available on .net 4.5. With these great improvements, you may need to update your use of the client when upgrading.
+
+_**If you're currently using version 1.x of the library, you should check out the [Version 2.0 Upgrade Guide](v2-upgrade-guide).**_

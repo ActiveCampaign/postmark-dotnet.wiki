@@ -1,6 +1,6 @@
 ### General Information
 * [Overview](Home)
-* [Attribution](Attributions)
+* [Contributions](Attribution)
 
 ### Version 1.x Documentation
 * [Version 1.x Overview](Home-v1.x)
@@ -13,8 +13,16 @@
 * [Getting Send Statistics](Sending Statistics)
 * [Adding Custom Email Headers](Custom-Headers)
 
-### Version 2.0 Documentation (Coming soon)
-* Version 1.x Upgrade Guide
+### Version 2.0 Documentation
+* [Getting Started](Getting-Started)
+* [Version 2.0 Upgrade Guide](v2-upgrade-guide)
 * Sending Email
+* Analyzing Sent Messages
+	* Searching
+	* Getting a message dump
+* Processing Inbound Email
+* Retriving Message Statistics
 * Handling Bounces
 * Managing Your Account
+	* Listing & Modifying Servers
+	* Listing & Modifying Sender Signatures
