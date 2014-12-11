@@ -15,7 +15,7 @@
 
 ### Version 2.0 Documentation
 * [Getting Started](Getting-Started)
-* [Version 2.0 Upgrade Guide](v2-upgrade-guide)
+* [Version 2.0 Upgrade Guide](version-2.0-upgrade-guide)
 * Sending Email
 * Analyzing Sent Messages
 	* Searching

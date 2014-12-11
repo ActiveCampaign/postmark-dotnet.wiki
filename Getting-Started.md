@@ -28,6 +28,6 @@ public async Task SendTestMessage(){
 
 ```
 
-This is the bare-minimum to send an email using the Postmark client, but you can do a great deal more with with the Postmark.Net library. Take special note that you should replace `<server token>` with the toekn you obtained in item two of the pre-requisites, and replace `<sender signature>` with the signature you obtained from item three of the pre-requisites above.
+This is the bare-minimum to send an email using the Postmark client, but you can do a great deal more with with the Postmark.Net library. Take special note that you should replace `<server token>` with the token you obtained in item two of the pre-requisites, and replace `<sender signature>` with the signature you obtained from item three of the pre-requisites above.
 
-**Next, check out more advanced sending options on our [Sending Email](v2-sending-email) wiki page, and the other topics listed in the sidebar on the right of this wiki.**
+**Next, check out more advanced sending options on our [Sending Email](sending-email) wiki page, and the other topics listed in the sidebar on the right of this wiki.**
