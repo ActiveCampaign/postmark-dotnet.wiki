@@ -48,7 +48,7 @@ try{
                              "sender@example.com", "recipient@example.com", 
                              "Test Sending.", "<b>Hello!</b>");
 
-    // This is not an ideal IAsyncResult handling, 
+    // This is not ideal IAsyncResult handling, 
     // but used here to simplify example.
     while (!asyncResult.IsCompleted){ Thread.Sleep(50);}
 
@@ -57,7 +57,7 @@ try{
     else { /* Resolve issue.*/ }
 
 }catch{
-    // Exceptions can occur when the requests time out.
+    // Exceptions can occur if request times out.
 }
 ``` 
 ###### Async Example (v2.0):
@@ -72,14 +72,19 @@ try{
     if (result.Status == PostmarkStatus.Success){ /* Handle success */ }
     else { /* Resolve issue.*/ }
 }catch{
-    // Exceptions can occur when the requests time out.
+    // Exceptions can occur if request times out.
 }
 ```
 
-While we recommend leveraging the asynchronous capabilities of the new client, if you want to use any of the client calls synchronously, we've included an extension method to do so:
+While we recommend leveraging the asynchronous capabilities of the 2.0 client, if you want to use any of the client calls synchronously, we've included an extension method to do so:
 
 ``` csharp
-//TODO: async to sync example
+var sendResult = client.SendMessageAsync(
+                        "sender@example.com", "recipient@example.com", 
+                        "A Test Message", "<b>Hello!")
+                        .WaitForResult();
+if(result.Status == PostmarkStatus.Success){ /*...*/ }
+
 ```
 
 ##### The `PostmarkClient` Eliminates Redundant Members:
@@ -89,7 +94,8 @@ The `PostmarkClient` class no longer implements `Authority` or `ServerToken` pro
 Due to the fact that .net 4.5 allows "optional" parameters, the client class also eliminates a large number of method overloads that allowed for many permutations of methods with a different number of parameters. Now, you may call a client method using only the parameters you need, omitting any that are not applicable:
 
 ```csharp
-//TODO: example
+var softBounces = await client
+    .GetBouncesAsync(type: PostmarkBounceType.SoftBounce);
 ```
 
 ##### Some Functionality is Supplied as Extension Methods:
@@ -98,6 +104,12 @@ In order to keep the core client class simple and easy to test, some functionali
 
 ```csharp
 using PostmarkDotNet;
+
+namespace YourApplication{
+    class AClass{
+        //....
+    }
+}
 ```
 
 This will ensure that all functionality is exposed to through the Visual Studio's Code Completion.
@@ -108,11 +120,22 @@ In the 1.x client, it was necessary to construct a `PostmarkMessage` from a `Mai
 
 ###### Send a `MailMessage` (v1.0):
 ``` csharp
-//TODO: example
+client.SendMessage(
+    new PostmarkMessage(
+        new MailMessage("sender@example.com", "recipient@example.com"){
+            Subject = "A Test Message",
+            Body = "<b>Hello!</b>"
+        })
+);
 ```
 
 ###### Send a `MailMessage` (v2.0):
 ``` csharp
-//TODO: example
+ var result = await client.SendMessageAsync(
+        new MailMessage("sender@example.com", "recipient@example.com"){
+            Subject = "A Test Message",
+            Body = "<b>Hello!</b>"
+        });
 ```
 
+*Note that some .net profiles do not support `MailMessage`, and as a result, you will need to use `PostmarkMessage` on those profiles.*
