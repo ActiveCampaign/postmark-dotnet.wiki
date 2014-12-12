@@ -55,9 +55,11 @@ var sendResult = await client.SendMessageAsync(message);
 
 ```
 
-Take special note that you can enable and disable message tracking (only messages witn an HTML body can be tracked). You may also set custom headers, as well include attachments (that can be referenced by an HTML body).
+_Take special note that you can enable and disable message tracking (only messages with an HTML body can be tracked). You may also set custom headers, as well include attachments (that can be referenced by an HTML body)._
 
 #### Send a Batch of Emails:
+
+You may send an `Array` or `IEnumerable` of `PostmarkMessage` objects in one call to the API. This is more efficient than sending emails individually, but consider bandwidth and message payload limits to determine how many messages to send at once:
 
 ```csharp
 var client = new PostmarkClient("<server token>");

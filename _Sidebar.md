@@ -17,12 +17,11 @@
 * [Getting Started](Getting-Started)
 * [Version 2.0 Upgrade Guide](Version-2.0-Upgrade-Guide)
 * [Sending Email](Sending-Email)
-* Analyzing Sent Messages
-	* Searching
-	* Getting a Message Dump
-* Processing Inbound Email
-* Retrieving Message Statistics
-* Handling Bounces
+* [Searching Sent Messages](Searching-Sent-Messages)
+* [Analyzing Sent Messages](Analyzing-Sent-Messages)
+* [Processing Inbound Email](Processing-Inbound-Email)
+* [Retrieving Message Statistics](Retrieving-Message-Statistics)
+* [Handling Bounces](Handling-Bounces)
 * [Managing Your Account](Managing-Your-Account)
 	* [Managing Your Servers](Managing-Your-Servers)
 	* [Managing Your Sender Signatures](Managing-Your-Sender-Signatures)
