@@ -44,8 +44,9 @@ The `PostmarkClient` is "Async-first", meaning that they return `Task`s instead 
 var client = new PostmarkClient("<server token>");
 
 try{
-    var asyncResult = client.BeginSendMessage("sender@example.com", "recipient@example.com", 
-                                              "Test Sending.", "<b>Hello!</b>");
+    var asyncResult = client.BeginSendMessage(
+                             "sender@example.com", "recipient@example.com", 
+                             "Test Sending.", "<b>Hello!</b>");
 
     // This is not an ideal IAsyncResult handling, 
     // but used here to simplify example.
