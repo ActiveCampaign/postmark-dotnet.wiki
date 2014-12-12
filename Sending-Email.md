@@ -40,7 +40,7 @@ var message = new PostmarkMessage()
     TrackOpens = true,
     Subject = "A complex email",
     TextBody = "Plain Text Body",
-    HtmlBody = "<html><body><img src=\"cid:test.jpg\"/></body></html>",
+    HtmlBody = "<html><body><img src=\"cid:embed_name.jpg\"/></body></html>",
     Tag = "New Year's Email Campaign",
     Headers = new HeaderCollection{
         {"X-CUSTOM-HEADER", "Header content"}
@@ -48,7 +48,7 @@ var message = new PostmarkMessage()
 };
 
 var imageContent = File.ReadAllBytes("test.jpg");
-message.AddAttachment(imageContent, "test.jpg");
+message.AddAttachment(imageContent, "test.jpg", "image/jpg", "embed_name.jpg");
 
 var client = new PostmarkClient("<server token>")
 var sendResult = await client.SendMessageAsync(message);

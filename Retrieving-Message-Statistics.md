@@ -3,53 +3,81 @@ The Postmark API allows you to gain powerful insights into the deliverability an
 #### Get Outbound Overview:
 
 ```csharp
-//TODO
+var outboundOverviewStats = await client
+	.GetOutboundOverviewStatsAsync("tag1",
+        DateTime.UtcNow - TimeSpan.FromDays(3), 
+        DateTime.UtcNow);
 ```
 
 #### Get Sent Counts:
 
 ```csharp
-//TODO
+ var outboundSentCounts = await client
+	.GetOutboundSentCountsAsync("tag1",
+		DateTime.UtcNow - TimeSpan.FromDays(3), 
+		DateTime.UtcNow)
 ```
 
 #### Get Bounce Counts:
 
 ```csharp
-//TODO
+var outboundBounceCounts = await client
+	.GetOutboundBounceCountsAsync("tag1",
+        DateTime.UtcNow - TimeSpan.FromDays(3), 
+        DateTime.UtcNow)
 ```
 
 #### Get SPAM Complaints:
 
 ```csharp
-//TODO
+var spamComplaints = await client
+	.GetOutboundSpamComplaintCountsAsync("tag1",
+		DateTime.UtcNow - TimeSpan.FromDays(3),
+        DateTime.UtcNow)
 ```
 
 #### Get Tracked Email Counts:
 
 ```csharp
-//TODO
+var trackingCounts = await client
+	.GetOutboundTrackingCountsAsync("tag1",
+		DateTime.UtcNow - TimeSpan.FromDays(3),
+		DateTime.UtcNow)
+
 ```
 
 #### Get Open Counts:
 
 ```csharp
-//TODO
+var openCounts = await client
+	.GetOutboundOpenCountsAsync("tag1",
+        DateTime.UtcNow - TimeSpan.FromDays(3),
+        DateTime.UtcNow);
 ```
 
 #### Get Platform Usage:
 
 ```csharp
-//TODO
+var platformUsage = await client
+	.GetOutboundPlatformCountsAsync("tag1",
+        DateTime.UtcNow - TimeSpan.FromDays(3),
+        DateTime.UtcNow);
 ```
 
 #### Get Client Usage:
 
 ```csharp
-//TODO
+ var mailClientCounts = await client
+	.GetOutboundClientUsageCountsAsync("tag1",
+            DateTime.UtcNow - TimeSpan.FromDays(3),
+            DateTime.UtcNow);
 ```
 
 #### Get Read Times:
 
 ```csharp
-//TODO
+var readTimes = await client
+	.GetOutboundReadtimeStatsAsync("tag1",
+		DateTime.UtcNow - TimeSpan.FromDays(3),
+		DateTime.UtcNow);
 ```
