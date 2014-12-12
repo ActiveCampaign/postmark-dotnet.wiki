@@ -30,7 +30,7 @@ using PostmarkDotNet.Legacy;
 
 *These extension methods are supplied to ease the transition to 2.0, but we recommend using the Task-based methods (those methods ending with "Async"), as the syntax and interactions are much simpler, and there is less overhead if you call them directly (instead of proxying them through the legacy extension methods).*
 
-##### `HeaderCollection` replaces the `NameValueCollection`:
+##### The `HeaderCollection` class replaces the `NameValueCollection`:
 
 We designed the 2.0 client as a Portable Class Library. However, the `NameValueCollection` that was used
 to carry headers in the `PostmarkMessage.Headers` property is not availble on all platforms. We've replaced
