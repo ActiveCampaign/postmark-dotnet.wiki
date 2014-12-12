@@ -3,35 +3,40 @@ The `PostmarkClient` allows you to search and process bounces from email that yo
 #### Get Delivery Stats:
 
 ```csharp
-//TODO
+var client = new PostmarkClient("<server token>");
+
+var deliveryStats = await client.GetDeliveryStatsAsync();
 ```
 
 #### Get Bounces:
 
 ```csharp
-//TODO
+var client = new PostmarkClient("<server token>");
+
+var bounces = await client.GetBouncesAsync();
 ```
 
 #### Get Bounce Dump:
 
 ```csharp
-//TODO
+var client = new PostmarkClient("<server token>");
+
+var bounceId = 42;
+var bounceDump = await client.GetBounceDumpAsync(bounceId);
 ```
 
 #### Activate a Bounce:
 
 ```csharp
-//TODO
+var client = new PostmarkClient("<server token>");
+
+var bounceId = 42;
+var bounceActivationStatus = await client.ActivateBounceAsync(bounceId);
 ```
 
 #### Get Bounce Tags:
 
 ```csharp
-//TODO
-```
-
-#### Get Bounce Types:
-
-```csharp
-//TODO
+var client = new PostmarkClient("<server token>");
+var bounceTags = await client.GetBounceTagsAsync();
 ```
