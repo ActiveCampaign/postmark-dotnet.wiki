@@ -41,13 +41,38 @@ The `PostmarkClient` is "Async-first", meaning that they return `Task`s instead 
 
 ###### Async Example (v1.x):
 ``` csharp
-//TODO: async example
+var client = new PostmarkClient("<server token>");
+
+try{
+    var asyncResult = client.BeginSendMessage("sender@example.com", "recipient@example.com", 
+                                              "Test Sending.", "<b>Hello!</b>");
+
+    // This is not an ideal IAsyncResult handling, 
+    // but used here to simplify example.
+    while (!asyncResult.IsCompleted){ Thread.Sleep(50);}
+
+    var result = client.EndSendMessage(asyncResult);
+    if (result.Status == PostmarkStatus.Success){ /* Handle success */ }
+    else { /* Resolve issue.*/ }
+
+}catch{
+    // Exceptions can occur when the requests time out.
+}
 ``` 
 ###### Async Example (v2.0):
 ``` csharp
+var client = new PostmarkClient("<server token>");
 
-//TODO: async example
+try{
+    var result = await client.SendMessageAsync(
+                 "sender@example.com", "recipient@example.com", 
+                 "Test Sending.", "<b>Hello!<b/>"
 
+    if (result.Status == PostmarkStatus.Success){ /* Handle success */ }
+    else { /* Resolve issue.*/ }
+}catch{
+    // Exceptions can occur when the requests time out.
+}
 ```
 
 While we recommend leveraging the asynchronous capabilities of the new client, if you want to use any of the client calls synchronously, we've included an extension method to do so:
@@ -89,5 +114,4 @@ In the 1.x client, it was necessary to construct a `PostmarkMessage` from a `Mai
 ``` csharp
 //TODO: example
 ```
-
 
