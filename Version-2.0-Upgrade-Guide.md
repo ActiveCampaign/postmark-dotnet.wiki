@@ -30,6 +30,24 @@ using PostmarkDotNet.Legacy;
 
 *These extension methods are supplied to ease the transition to 2.0, but we recommend using the Task-based methods (those methods ending with "Async"), as the syntax and interactions are much simpler, and there is less overhead if you call them directly (instead of proxying them through the legacy extension methods).*
 
+##### `HeaderCollection` replaces the `NameValueCollection`:
+
+We designed the 2.0 client as a Portable Class Library. However, the `NameValueCollection` that was used
+to carry headers in the `PostmarkMessage.Headers` property is not availble on all platforms. We've replaced
+this class with a new class called `HeaderCollection`. If you're working with a legacy codebase, you can use the
+`AsHeaderCollection()` extension method to ease the transition:
+
+```csharp
+
+NameValueCollection headers = ....;
+
+var message = new PostmarkMessage(){
+    Headers = headers.AsHeaderCollection(),
+    ...
+}
+
+```
+
 ##### The `PostmarkBounce` class now uses an Integer ID:
 
 The `PostmarkBounce` class now uses `int` instead of `string` for their ID. This was an oversight in the 1.x releases and is being corrected for better type safety in 2.0. you can use `int.Parse(stringValue)` and `intValue.ToString()` to convert between these types.
