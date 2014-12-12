@@ -1,4 +1,4 @@
-You can search for messages that you have previously sent using Postmark using the `PostmarkClient` class.
+You can search for messages that you have previously sent using Postmark with the `PostmarkClient` class.
 
 #### Get Sent Messages Matching Criteria:
 
