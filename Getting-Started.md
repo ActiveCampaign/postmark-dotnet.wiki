@@ -3,15 +3,13 @@ Getting started with Postmark is very easy. Let's talk about pre-requisites:
 ### Pre-requisites:
 1. A Postmark Account: [Sign up for a new account](https://postmarkapp.com/sign_up).
 2. A "Server Token": [Set up a new 'server' in your account](https://postmarkapp.com/servers).
-3. A "Sender Signature": [Create a sender signature here](https://postmarkapp.com/signatures).
+3. A "Sender Signature": [Create a sender signature](https://postmarkapp.com/signatures/new).
 
 ### Sending your first email:
 
 Postmark is designed to make sending email super easy, the following snippet shows how easy it is to get started:
 
 ```csharp
-using PostmarkDotNet;
-
 public async Task SendTestMessage(){
 	
 	var client = new PostmarkClient("<server token>");
@@ -21,8 +19,17 @@ public async Task SendTestMessage(){
 			"ben@example.com", 
 			"Hello from Postmark!",
 			"This is just a friendly hello from your friends at Postmark.");
+
+		// If there's a problem with the content of your message,
+		// the API will still return, but with an error status code, 
+		// you should take appropriate steps to resolve/retry if this 
+		// happens.
+		if (result.Status == PostmarkStatus.Success){ /* Handle success */ }
+    	else { /* Resolve issue.*/ }
+
 	}catch{
-		//log/recover	
+		// Calls to the client can throw an exception 
+		// if the request to the API times out.
 	}
 }
 
