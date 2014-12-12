@@ -35,7 +35,8 @@ var adminClient = new PostmarkAdminClient("<account token>");
 var serverId = 42;
 var server = await adminClient.GetServerAsync(serverId);
 
-var updatedServer = await adminClient.EditServerAsync(42,"Update Test Server Name");
+var updatedServer = await adminClient
+	.EditServerAsync(42,"Update Test Server Name");
 
 Console.Writeline(updatedServer.Name);
 ```
