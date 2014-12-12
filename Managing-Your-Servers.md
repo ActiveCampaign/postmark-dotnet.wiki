@@ -1,13 +1,15 @@
-The Postmark API allows you to isolate the email you send into "Servers" - you can think of these as "Virtual Mail Servers," all emails that you send or recieve using Postmark are associated with a single Server. The Postmark API allows you to create, read, update, and delete Servers programatically.
+The Postmark API allows you to isolate the email you send into "Servers." You can think of these as "Virtual Mail Servers," all emails that you send or recieve using Postmark are associated with a single Server. 
 
-#### Creating a new Server:
+The Postmark API allows you to create, read, update, and delete Servers programatically.
+
+#### Creating a New Server:
 
 ```csharp
 var adminClient = new PostmarkAdminClient("<account token>");
 var newServer = await adminClient.CreateServerAsync("Test Server");
 ```
 
-#### Getting a list of your Servers:
+#### Getting a List of Servers:
 
 ```csharp
 var adminClient = new PostmarkAdminClient("<account token>");
@@ -19,7 +21,7 @@ foreach(var server in servers.Servers){
 }
 ```
 
-#### Getting a single Server:
+#### Getting a Single Server:
 
 ```csharp
 var adminClient = new PostmarkAdminClient("<account token>");
