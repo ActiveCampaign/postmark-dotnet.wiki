@@ -8,7 +8,7 @@ var client = new PostmarkClient("<server token>");
 var matchedInboundMessages = await client
 	.GetInboundMessagesAsync(0, 100, "customer@example.com", 
 	"support@example.com", 
-	"Reply to this to this message verify your email address.");
+	"Reply to this message verify your email address.");
 ```
 
 #### Get A Single Inbound Message:
