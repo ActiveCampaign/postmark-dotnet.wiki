@@ -16,13 +16,13 @@
 ### Version 2.0 Documentation
 * [Getting Started](Getting-Started)
 * [Version 2.0 Upgrade Guide](Version-2.0-Upgrade-Guide)
-* Sending Email
+* [Sending Email](Sending-Email)
 * Analyzing Sent Messages
 	* Searching
 	* Getting a Message Dump
 * Processing Inbound Email
 * Retrieving Message Statistics
 * Handling Bounces
-* Managing Your Account
-	* Listing & Modifying Servers
-	* Listing & Modifying Sender Signatures
+* [Managing Your Account](Managing-Your-Account)
+	* [Managing Your Servers](Managing-Your-Servers)
+	* [Managing Your Sender Signatures](Managing-Your-Sender-Signatures)
