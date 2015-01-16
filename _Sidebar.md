@@ -1,6 +1,5 @@
 ### General Information
 * [Overview](Home)
-* [Contributions](Attribution)
 
 ### Version 2.0 Documentation
 * [Getting Started](Getting-Started)
