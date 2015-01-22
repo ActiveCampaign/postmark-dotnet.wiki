@@ -17,7 +17,8 @@ var matchedSentMessages = await client
 var client = new PostmarkClient("<server token>");
 
 var messageId = "sent message id";
-var messageDetail = await client.GetOutboundMessageDetailsAsync(messageId);
+var messageDetail = await client
+	.GetOutboundMessageDetailsAsync(messageId);
 ```
 
 #### Get Sent Message Dump:
@@ -26,5 +27,6 @@ var messageDetail = await client.GetOutboundMessageDetailsAsync(messageId);
 var client = new PostmarkClient("<server token>");
 
 var messageId = "sent message id";
-var messageDump = await client.GetOutboundMessageDumpAsync(messageId);
+var messageDump = await client
+	.GetOutboundMessageDumpAsync(messageId);
 ```
