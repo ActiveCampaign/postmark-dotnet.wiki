@@ -1,3 +1,6 @@
+This page includes information for the current release of Postmark.Net
+---
+
 ### Does 2.0 Require Changes to Your App?
 _If_ your application targets older versions of .net (v2.0-v4.0), _no modifications should be needed._ The Postmark.Net NuGet package contains only minor revisions for the assemblies that target these older frameworks; You can continue to use the client as you have in the past.
 
