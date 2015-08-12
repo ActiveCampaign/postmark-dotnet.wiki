@@ -46,7 +46,7 @@ var message = new TemplatedPostmarkMessage
         new PostmarkMessageAttachment()
         {
              Content = Convert.ToBase64String(File.ReadAllBytes("./logo.png")),
-             ContentId = "logo.png",
+             ContentId = "cid:logo.png",
              ContentType = "image/png",
              Name = "logo.png"
         }
