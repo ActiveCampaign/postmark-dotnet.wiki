@@ -24,7 +24,7 @@ public async Task SendTestMessage(){
 		// the API will still return, but with an error status code, 
 		// you should take appropriate steps to resolve/retry if this 
 		// happens.
-		if (result.Status == PostmarkStatus.Success){ /* Handle success */ }
+		if (sendResult.Status == PostmarkStatus.Success){ /* Handle success */ }
     	else { /* Resolve issue.*/ }
 
 	}catch{
