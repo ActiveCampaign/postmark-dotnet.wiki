@@ -14,7 +14,7 @@
 * [Managing Your Account](Managing-Your-Account)
 	* [Managing Your Servers](Managing-Your-Servers)
 	* [Managing Your Sender Signatures](Managing-Your-Sender-Signatures)
-* [Troubleshooting Async+Await](Troubleshooting Async/Await)
+* [Troubleshooting Async&Await](Troubleshooting-Async-&-Await)
 
 ### Version 1.x Documentation
 * [Version 1.x Overview](Home-v1.x)
