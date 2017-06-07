@@ -5,7 +5,7 @@
 * [Getting Started](Getting-Started)
 * [Version 2.0 Upgrade Guide](Version-2.0-Upgrade-Guide)
 * [Sending Email](Sending-Email)
-       * [Sending Using Templates](https://github.com/wildbit/postmark-dotnet/wiki/Sending-Using-a-Template)
+	* [Sending Using Templates](https://github.com/wildbit/postmark-dotnet/wiki/Sending-Using-a-Template)
 * [Searching Sent Messages](Searching-Sent-Messages)
 * [Analyzing Sent Messages](Analyzing-Sent-Messages)
 * [Processing Inbound Email](Processing-Inbound-Email)
