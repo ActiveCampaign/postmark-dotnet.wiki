@@ -59,7 +59,9 @@ _Take special note that you can enable and disable message tracking (only messag
 
 #### Send a Batch of Emails:
 
-You may send an `Array` or `IEnumerable` of `PostmarkMessage` objects in one call to the API. This is more efficient than sending emails individually, but consider bandwidth and message payload limits to determine how many messages to send at once:
+You may send an `Array` or `IEnumerable` of `PostmarkMessage` objects in one call to the API. This is more efficient than sending emails individually, but consider bandwidth and message payload limits to determine how many messages to send at once.
+
+Please note that the `/batch` endpoint will return a 200-level http status, even when validation for individual messages may fail. Users of these endpoints should check the success and error code for each message in the response from our API (the results are ordered the same as the original messages).
 
 ```csharp
 var client = new PostmarkClient("<server token>");
