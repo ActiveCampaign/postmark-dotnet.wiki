@@ -46,7 +46,7 @@ var message = new PostmarkMessage()
     Headers = new HeaderCollection{
         {"X-CUSTOM-HEADER", "Header content"}
     },
-    MessageStream = "outbound" // or your custom Message Stream
+    MessageStream = "outbound" // here you can set your custom Message Stream
 };
 
 var imageContent = File.ReadAllBytes("test.jpg");
