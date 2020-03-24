@@ -26,6 +26,7 @@ public async Task SendTestMessage(){
 	}
 }
 ```
+_Note: By default, the message will be sent via the default transactional Message Stream ("outbound")._
 
 #### Sending Complex Emails:
 
@@ -44,7 +45,8 @@ var message = new PostmarkMessage()
     Tag = "New Year's Email Campaign",
     Headers = new HeaderCollection{
         {"X-CUSTOM-HEADER", "Header content"}
-    }
+    },
+    MessageStream = "outbound" // or your custom Message Stream
 };
 
 var imageContent = File.ReadAllBytes("test.jpg");
