@@ -12,6 +12,7 @@
 * [Retrieving Message Statistics](Retrieving-Message-Statistics)
 * [Handling Bounces](Handling-Bounces)
 * [Managing Suppressions](Managing-Suppressions)
+* [Working with Message Streams](Working-with-Message-Streams)
 * [Managing Your Account](Managing-Your-Account)
 	* [Managing Your Servers](Managing-Your-Servers)
 	* [Managing Your Sender Signatures](Managing-Your-Sender-Signatures)
