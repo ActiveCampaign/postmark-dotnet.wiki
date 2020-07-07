@@ -34,3 +34,20 @@ var inboundMessageId = "a message id";
 var bypassResult = await client
 	.BypassBlockedInboundMessage(inboundMessageId);
 ```
+
+
+#### Parsing Inbound Webhook data
+
+**See [Inbound Webhooks](https://postmarkapp.com/developer/webhooks/inbound-webhook) for more information.**
+
+You can use the `PostmarkInboundWebhookMessage` model to represent the data received via the Inbound Webhook.
+
+```csharp
+// Example implementing an Inbound Webhook endpoint in ASP.NET Web API
+[HttpPost]
+public async Task<IActionResult> PostInboundWebhook(PostmarkInboundWebhookMessage message)
+{
+    // Process the inbound hook data
+    return NoContent();
+}
+```
