@@ -33,3 +33,26 @@ message.TemplateModel = new {
 var client = new PostmarkClient("<server token>");
 await client.SendMessageAsync(message);
 ```
+
+#### Batch Sending templated messages
+
+You may send an `Array` or `IEnumerable` of `TemplatedPostmarkMessage` objects in one call to the API. This is more efficient than sending emails individually, but consider bandwidth and message payload limits to determine how many messages to send at once.
+
+Please note that batch endpoints will return a 200-level http status, even when validation for individual messages may fail. Users of these endpoints should check the success and error code for each message in the response from our API (the results are ordered the same as the original messages).
+
+```csharp
+var client = new PostmarkClient("<server token>");
+
+// Generate an array of TemplatedPostmarkMessage objects.
+var messages = CreateBatchOfTemplatedEmails();
+
+// Send the messages.
+var results = await client.SendMessagesAsync(messages);
+
+// Iterate over each result to confirm the message was sent successfully.
+foreach(var result in results){
+	if(result.Status != PostmarkStatus.Success){
+		//Recover from issue.
+	}
+}
+```
