@@ -51,7 +51,7 @@ var results = await client.SendMessagesAsync(messages);
 
 // Iterate over each result to confirm the message was sent successfully.
 foreach(var result in results){
-	if(result.Status != PostmarkStatus.Success){
+	if(result.ErrorCode != 0){
 		//Recover from issue.
 	}
 }
