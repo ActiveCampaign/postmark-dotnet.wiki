@@ -38,7 +38,7 @@ await client.SendMessageAsync(message);
 
 You may send an `Array` or `IEnumerable` of `TemplatedPostmarkMessage` objects in one call to the API. This is more efficient than sending emails individually, but consider bandwidth and message payload limits to determine how many messages to send at once.
 
-Please note that batch endpoints will return a 200-level http status, even when validation for individual messages may fail. Users of these endpoints should check the success and error code for each message in the response from our API (the results are ordered the same as the original messages).
+Please note that batch endpoints will return a 200-level Http Status, even when validation for individual messages may fail. Users of these endpoints should check the **error code** for each message in the response from our API (the results are ordered the same as the original messages).
 
 ```csharp
 var client = new PostmarkClient("<server token>");
