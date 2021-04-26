@@ -34,25 +34,24 @@ If you'd like to send more sophisticated emails, you can use the `PostmarkMessag
 
 ```csharp
 
-var message = new PostmarkMessage()
+var message = new PostmarkMessage
 {
     To = "recipient@example.com",
+    Cc = "cc@example.com",
     From = "sender@example.com",
     TrackOpens = true,
     Subject = "A complex email",
     TextBody = "Plain Text Body",
     HtmlBody = "<html><body><img src=\"cid:embed_name.jpg\"/></body></html>",
     Tag = "New Year's Email Campaign",
-    Headers = new HeaderCollection{
-        {"X-CUSTOM-HEADER", "Header content"}
-    },
+    Headers = new HeaderCollection(new Dictionary<string, string> { { "X-CUSTOM-HEADER", "Header content" } }),
     MessageStream = "outbound" // here you can set your custom Message Stream
 };
 
 var imageContent = File.ReadAllBytes("test.jpg");
 message.AddAttachment(imageContent, "test.jpg", "image/jpg", "embed_name.jpg");
 
-var client = new PostmarkClient("<server token>")
+var client = new PostmarkClient("<server token>");
 var sendResult = await client.SendMessageAsync(message);
 
 ```
